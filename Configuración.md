@@ -1,1 +1,1 @@
-b
+El programa no necesita de ningún tipo de configuración adicional o especial. 
